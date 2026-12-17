@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/icelanderus/DOIT-Android-App/releases/latest/download/DOIT.apk"><strong>⬇ Download the latest APK</strong></a>
   <br>
-  Current version: <strong>5.0</strong>
+  Current version: <strong>5.4.2</strong>
   <br>
   No ads · No account · No subscription
 </p>
@@ -48,9 +48,11 @@ The source code isn't in this repo yet — but it's coming. DOIT!!! will be open
 - **Built on a foreground service** — a `specialUse` foreground service plus a wake lock keep the alarm alive for up to 15 minutes, even with the screen off.
 - **1–24 reminders per day** — every task shows its own repeat / nag interval (every 5 min, 10 min, 30 min, 1 hour, daily…), so you always know exactly what to expect.
 - **Themes that recolor the whole app** — Material Design packs (Indigo Expressive, Emerald Botanical, Sunset Terracotta, Steam Rust & Copper, Midnight Obsidian and more) with System / Light / Dark display modes, as seen in the screenshots below.
-- **Your alarm, your sound** — built-in alarm sounds (Standard Loud Alert, Emergency Siren, Gentle Chime, Digital Beep, Classic Bell) or a custom local sound: pick any audio file or a system ringtone.
-- **Voice Reminder Speech** — optionally reads the task title aloud when a reminder triggers.
-- **Test mode** — start a task title with `test` and the first reminder fires in 10 seconds for instant validation.
+- **Your alarm, your sound** — 10 built-in alarm sounds (free: Doorbell Tone, Musical Alert, Magic Marimba), or pick any audio file or a system ringtone as a custom local sound in the Full Version.
+- **Voice Reminder Speech** — optionally reads the task title aloud when a reminder triggers, in your choice of voice persona: **Coach**, **Calm**, or **Sergeant** (your phone's built-in text-to-speech voices).
+- **Test Reminder** — a button on the main screen (and in the reminder editor) that fires the real alert right now, so you can hear exactly how it will nag you.
+- **Type-to-dismiss** — optional strict mode: the alert only stops when you type **IT'S DONE** letter by letter.
+- **Send feedback** — a Settings entry that opens the Google Play listing, so testers and users can send private feedback through Play.
 - **Permission guidance** — an in-app banner walks you through notification, overlay and exact-alarm access in the correct order.
 
 ## Screenshots
@@ -118,13 +120,19 @@ Real captures of the app from the author's phone:
 1. Download the APK from the link above.
 2. Open it and allow installing from the browser when Android asks (this is normal for apps installed outside Google Play).
 3. Open DOIT!!!, grant the permissions it walks you through (notifications, overlay, exact alarms), and add your first task.
-4. Try it first: name a task starting with `test` — it will nag you in 10 seconds.
+4. Try it first: tap **Test Reminder** on the main screen to hear the real alert.
+
+## Free and Full Version
+
+Everything is unlocked for your first 7 days. After that, the free version keeps the core app with up to 3 active reminders, the basic theme, and 3 alarm sounds.
+
+The **Full Version** is a one-time purchase (USD 1.99) — no subscription, ever — and unlocks unlimited reminders, all theme packs, all 10 alarm sounds plus your own custom sounds, and voice features. It is available on Google Play: closed testing is completed and production access has been applied for.
 
 ## Privacy
 
 - Your tasks live in a local database on your phone.
 - No accounts, no sign-up.
-- **AD FREE!!!** — no ads, no subscriptions, no nonsense.
+- **AD FREE!!!** — no ads, no subscriptions, no nonsense. The optional one-time Full Version purchase is handled by Google Play.
 
 ## Notes
 
